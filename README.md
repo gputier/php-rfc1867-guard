@@ -1,5 +1,7 @@
 # php-rfc1867-guard
 
+> Canonical one-line description (README and the GitHub "About" field should carry this exact sentence): Closes the php2shell session upload-progress route (CVE-2026-109619). Tested PHP 5.4-8.5 NTS x86_64. Not a CVE fix.
+
 This extension closes one route of CVE-2026-109619, the session upload-progress handler. It does not fix either CVE. The only complete fix is a PHP build that carries the official patch: PHP 8.2.35, 8.3.36, 8.4.27, 8.5.12 or later, or a vendor backport (Sury, Remi, TuxCare, cPanel EA4, CloudLinux alt-php, distributions). Install that first. Use the guard as a partial stopgap where no patched build exists, and as a second layer next to the patched build.
 
 ## The vulnerability
